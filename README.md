@@ -2,7 +2,7 @@
 
 A 4-workshop series that bridges React fluency to React Native capability.
 Each workshop has its own exercise app, focused on the layer it teaches:
-Workshop 1 uses **Dev Directory**, Workshop 2 uses **Card Vault**, Workshop 3 uses **Pocket Chat**.
+Workshop 1 uses **Dev Directory**, Workshop 2 uses **Card Vault**, Workshop 3 uses **Pocket Agent**.
 
 ## Workshops
 
@@ -10,7 +10,7 @@ Workshop 1 uses **Dev Directory**, Workshop 2 uses **Card Vault**, Workshop 3 us
 |--------|----------|-----|------|-------|
 | `main` | Workshop 1 · JS/TS | Dev Directory | Snack | Hooks, context, async patterns, first native-only API |
 | `session-2` | Workshop 2 · CSS | Card Vault | Snack | StyleSheet, Flexbox, platform styles, animation |
-| `session-3` | Workshop 3 · HTML | Pocket Chat | Snack + Expo Go | Components, FlatList, Navigation |
+| `session-3` | Workshop 3 · HTML | Pocket Agent | Snack + Expo Go | Components, FlatList, Navigation |
 | `session-4` | Workshop 4 · Hardware | — | Local + Expo Go | Camera, location, permissions |
 
 ## Solutions
