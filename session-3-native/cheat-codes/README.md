@@ -11,14 +11,16 @@ Copy-paste answers. Try the step first, then peek.
 
 The solved app (including bonus) is on the `solution/session-03-pocket-chat` branch.
 
-## Live run (20 min)
+## Live run (inside the presentation)
 
-| Min | Do | Say |
-|-----|----|-----|
-| 0-1 | Open starter on phone and simulator | "A history of conversations with an agent. Run it. It breaks." |
-| 1-5 | Base | Read the error out loud. It is the one rule from the slide. Then FlatList. |
-| 5-12 | Mid | Container, navigator, screens. Params carry the id. |
-| 12-18 | Stretch | Inverted list, `onChangeText` is a string, Pressable has no look, spinner while the agent "thinks". |
-| 18-20 | Bonus | "Tabs, pull to refresh and a Modal are yours. It is in `BONUS.md`." |
+Each level goes right after the slides that explain it.
 
-If you run late: skip Stretch and hand it over as bonus. Base + Mid is already the core of the workshop.
+| After slide | Do | Time | Say |
+|-------------|----|------|-----|
+| 12 (The one rule) | Open the starter. Red error. Wrap the name in `<Text>` (Base step 1) | 1 min | "The error is the rule we just saw." |
+| 14 (FlatList props) | `ScrollView` → `FlatList` (Base step 2) | 3 min | "500 rows drawn at once. That is the freeze from the story." |
+| 21 (Params) | Stack, params, header title (Mid). Do not cut this one | 7 min | "Container, navigator, screens. Params carry the id." |
+| Live: Stretch slide | Chat with the agent, only if you are on time | 6 min | "Inverted list, `onChangeText` is a string, Pressable has no look, spinner while the agent thinks." |
+| Practice slides | Bonus is theirs: tabs, pull to refresh, Modal (`../BONUS.md`) | on their own | "Pick a level and repeat it." |
+
+If you are late, skip Stretch and give it as bonus. Slides 15 and 16 (Pressable, ActivityIndicator) are skipped in the deck, so say one line about them before Stretch.
