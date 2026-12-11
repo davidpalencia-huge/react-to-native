@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Pocket Chat",
+    "slug": "pocket-chat-session-3-exercise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"]
+  }
+}
