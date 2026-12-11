@@ -7,7 +7,7 @@ export default function SettingsScreen() {
   return (
     <View style={styles.screen}>
       <Pressable onPress={() => setConfirmOpen(true)}>
-        <Text style={styles.danger}>Log out</Text>
+        <Text style={styles.danger}>Clear history</Text>
       </Pressable>
 
       <Modal
@@ -18,13 +18,13 @@ export default function SettingsScreen() {
       >
         <View style={styles.backdrop}>
           <View style={styles.card}>
-            <Text style={styles.title}>Log out?</Text>
+            <Text style={styles.title}>Clear all conversations?</Text>
             <View style={styles.actions}>
               <Pressable onPress={() => setConfirmOpen(false)}>
                 <Text style={styles.cancel}>Cancel</Text>
               </Pressable>
               <Pressable onPress={() => setConfirmOpen(false)}>
-                <Text style={styles.danger}>Log out</Text>
+                <Text style={styles.danger}>Clear</Text>
               </Pressable>
             </View>
           </View>
@@ -44,7 +44,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  card: { backgroundColor: '#fff', padding: 24, borderRadius: 14, gap: 20, minWidth: 240 },
+  card: { backgroundColor: '#fff', padding: 24, borderRadius: 14, gap: 20, minWidth: 260 },
   title: { fontWeight: '700', fontSize: 18 },
   actions: { flexDirection: 'row', justifyContent: 'space-between' },
 });

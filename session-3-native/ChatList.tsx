@@ -29,7 +29,7 @@ export default function ChatList() {
           onPress={() => navigation.navigate('Chat', { id: item.id, name: item.name })}
         >
           <View style={styles.avatar}>
-            <Text style={styles.avatarText}>{item.name[0]}</Text>
+            <Text style={styles.avatarText}>AI</Text>
           </View>
           <View style={styles.body}>
             <Text style={styles.name}>{item.name}</Text>
@@ -53,7 +53,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  avatarText: { color: '#fff', fontWeight: '700', fontSize: 18 },
+  avatarText: { color: '#fff', fontWeight: '700', fontSize: 16 },
   body: { flex: 1 },
   name: { fontWeight: '600', fontSize: 16 },
   last: { color: '#666', marginTop: 2 },
