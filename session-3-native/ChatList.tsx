@@ -1,21 +1,43 @@
-import { ScrollView, View, Text, StyleSheet } from 'react-native';
+import { useState } from 'react';
+import { FlatList, Pressable, View, Text, StyleSheet } from 'react-native';
+import { useNavigation } from '@react-navigation/native';
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { chats } from './data';
+import type { RootStackParamList } from './types';
+
+type Navigation = NativeStackNavigationProp<RootStackParamList>;
 
 export default function ChatList() {
+  const navigation = useNavigation<Navigation>();
+  const [refreshing, setRefreshing] = useState(false);
+
+  const onRefresh = () => {
+    setRefreshing(true);
+    setTimeout(() => setRefreshing(false), 1000);
+  };
+
   return (
-    <ScrollView style={styles.screen}>
-      {chats.map(chat => (
-        <View key={chat.id} style={styles.row}>
+    <FlatList
+      style={styles.screen}
+      data={chats}
+      keyExtractor={chat => chat.id}
+      refreshing={refreshing}
+      onRefresh={onRefresh}
+      renderItem={({ item }) => (
+        <Pressable
+          style={({ pressed }) => [styles.row, pressed && styles.pressed]}
+          onPress={() => navigation.navigate('Chat', { id: item.id, name: item.name })}
+        >
           <View style={styles.avatar}>
-            <Text style={styles.avatarText}>{chat.name[0]}</Text>
+            <Text style={styles.avatarText}>{item.name[0]}</Text>
           </View>
           <View style={styles.body}>
-            {chat.name}
-            <Text style={styles.last}>{chat.last}</Text>
+            <Text style={styles.name}>{item.name}</Text>
+            <Text style={styles.last}>{item.last}</Text>
           </View>
-        </View>
-      ))}
-    </ScrollView>
+        </Pressable>
+      )}
+    />
   );
 }
 
