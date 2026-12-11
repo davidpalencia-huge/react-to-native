@@ -10,7 +10,7 @@ In `ChatList.tsx`, the row body has a loose string. Wrap it:
 <Text style={styles.name}>{chat.name}</Text>
 ```
 
-The list now shows. Scroll fast with 500 rows: it works, but every row is drawn at once. That is the Android freeze from the story.
+The list now shows. Scroll fast with 500 conversations: it works, but every row is drawn at once. That is the Android freeze from the story.
 
 ## Step 2 · ScrollView → FlatList (live, 3 min)
 
@@ -31,7 +31,7 @@ export default function ChatList() {
       renderItem={({ item }) => (
         <View style={styles.row}>
           <View style={styles.avatar}>
-            <Text style={styles.avatarText}>{item.name[0]}</Text>
+            <Text style={styles.avatarText}>AI</Text>
           </View>
           <View style={styles.body}>
             <Text style={styles.name}>{item.name}</Text>
@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  avatarText: { color: '#fff', fontWeight: '700', fontSize: 18 },
+  avatarText: { color: '#fff', fontWeight: '700', fontSize: 16 },
   body: { flex: 1 },
   name: { fontWeight: '600', fontSize: 16 },
   last: { color: '#666', marginTop: 2 },

@@ -7,7 +7,7 @@ export default function ChatList() {
       {chats.map(chat => (
         <View key={chat.id} style={styles.row}>
           <View style={styles.avatar}>
-            <Text style={styles.avatarText}>{chat.name[0]}</Text>
+            <Text style={styles.avatarText}>AI</Text>
           </View>
           <View style={styles.body}>
             {chat.name}
@@ -31,7 +31,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  avatarText: { color: '#fff', fontWeight: '700', fontSize: 18 },
+  avatarText: { color: '#fff', fontWeight: '700', fontSize: 16 },
   body: { flex: 1 },
   name: { fontWeight: '600', fontSize: 16 },
   last: { color: '#666', marginTop: 2 },

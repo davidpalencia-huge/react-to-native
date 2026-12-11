@@ -51,7 +51,7 @@ export default function ChatList({ navigation }: Props) {
           onPress={() => navigation.navigate('Chat', { id: item.id, name: item.name })}
         >
           <View style={styles.avatar}>
-            <Text style={styles.avatarText}>{item.name[0]}</Text>
+            <Text style={styles.avatarText}>AI</Text>
           </View>
           <View style={styles.body}>
             <Text style={styles.name}>{item.name}</Text>
@@ -75,7 +75,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  avatarText: { color: '#fff', fontWeight: '700', fontSize: 18 },
+  avatarText: { color: '#fff', fontWeight: '700', fontSize: 16 },
   body: { flex: 1 },
   name: { fontWeight: '600', fontSize: 16 },
   last: { color: '#666', marginTop: 2 },
@@ -96,15 +96,15 @@ export default function ChatScreen({ route }: Props) {
 
   return (
     <View style={styles.screen}>
-      <Text>
-        Chat #{id} with {name}
-      </Text>
+      <Text style={styles.title}>{name}</Text>
+      <Text>Conversation #{id}</Text>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  screen: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 6 },
+  title: { fontWeight: '700', fontSize: 18 },
 });
 ```
 
@@ -120,5 +120,5 @@ const styles = StyleSheet.create({
 ## Traps
 
 - Title does not change: `options` must be a function `({ route }) => ...`, not an object.
-- Pass `id` and `name`, not the whole chat object.
+- Pass `id` and `name`, not the whole conversation object.
 - `ChatList` has no `navigation` prop? It must be registered as a `Stack.Screen`, not rendered by hand.

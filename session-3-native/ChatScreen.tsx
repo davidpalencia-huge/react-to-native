@@ -1,7 +1,7 @@
 import { View, Text, StyleSheet } from 'react-native';
 
 // Mid level: read id and name from route.params.
-// Stretch level: turn this into a real chat.
+// Stretch level: turn this into a chat with the agent.
 export default function ChatScreen() {
   return (
     <View style={styles.screen}>
